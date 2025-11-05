@@ -1,0 +1,23 @@
+#macOS
+.DS_Store
+
+#Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Virtual envs and deps
+.env
+env/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints
+
