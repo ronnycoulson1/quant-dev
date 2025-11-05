@@ -1,0 +1,4 @@
+# Ignore IDE and virtual environment files from language stats
+.idea/* linguist-vendored
+.venv/* linguist-vendored
+notebooks/* linguist-vendored
